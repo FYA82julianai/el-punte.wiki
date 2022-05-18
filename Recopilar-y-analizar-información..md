@@ -1,0 +1,1 @@
+la información es que el puente esta mal entonces hay que hacer uno nuevo para no poner en riesgos la vida de las personas que  lo utilizan
