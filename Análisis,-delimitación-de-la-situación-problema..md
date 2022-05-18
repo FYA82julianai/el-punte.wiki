@@ -1,0 +1,1 @@
+El puente: la situación del puente es que el puente esta en mal estado ya que le esta saliendo lama verde ya que esta ubicado en aguas contaminada se esta pudriendo por que el puente es de madera y eso pone en riesgos las personas que lo esta utilizando para transportarse. 
