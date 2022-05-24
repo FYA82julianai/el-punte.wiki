@@ -1,1 +1,1 @@
-.
+La solución adecuada es hacer un puente nuevo así podemos asegurar la vida de las personas que lo utilizan, eso puede garantizar la seguridad de las personas 
